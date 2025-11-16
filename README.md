@@ -2,16 +2,16 @@
 
 Voy a explicar los ejercicios del 1 al 25 hechos en java
 
-## 1. Numeros primos en un rango
+## 1. Numeros primos
 En este ejercicio pedimos dos numeros y mostramos todos los numeros primos que estan entre esos, usamos ciclos y condicionales para revisar si cada numero tiene solo dos divisores
 
-## 2. Serie de Fibonacci
+## 2. Fibonacci
 Se pide un numero n y se generan los primeros n numeros de Fibonacci, tambien se usan variables para guardar los valores anteriores y un ciclo para ir sumando
 
 ## 3. Promedio de calificaciones
 Aqui pedimos varias notas al usuario, calculamos el promedio y contamos cuantas notas quedaron por encima del promedio, en este use listas, ciclos y condicionales
 
-## 4. Tabla de multiplicar con formato
+## 4. Tabla de multiplicar
 Se pide un numero y se imprime su tabla de multiplicar del 1 al 10, se usa un ciclo y se da formato para que se vea un poco mas ordenado
 
 ## 5. Adivina el numero
@@ -20,7 +20,7 @@ Se genera un numero aleatorio y el usuario debe adivinarlo, el sistema le dice s
 ## 6. Calculadora de edad exacta
 Se pide la fecha de nacimiento y se calcula la edad actual en años, meses y dias, se usan fechas y operaciones para calcular la diferencia
 
-## 7. Cajero automatico simplificado
+## 7. Cajero automatico
 Simulamos un cajero donde el usuario puede retirar, depositar o ver su saldo, en este se usa un menu dentro de un ciclo y condicionales para cada opcion
 
 ## 8. Valor maximo y minimo
@@ -53,13 +53,13 @@ Clase Producto con nombre, precio y cantidad, el inventario guarda varios produc
 ## 17. Sistema Academico
 Tenemos cursos, docentes y estudiantes, cada curso tiene un docente y una lista de estudiantes y tambien Hay un metodo para mostrar los estudiantes del curso
 
-## 18. Figuras geometricas
+## 18. Figuras
 Una clase Figura con un metodo para calcular el area, cuadrado, circulo y triangulo heredan y hacen su propio calculo, es polimorfismo
 
 ## 19. Juego de Personajes
 Cada personaje tiene nombre, vida y poder, el metodo atacar descuenta vida a otro personaje, es interaccion entre objetos
 
-## 20. Reloj digital
+## 20. Reloj
 Clase con hora, minuto y segundo. Tiene un metodo para aumentar un segundo y otro para mostrar la hora, se valida cuando pasan de 59
 
 ## 21. Numeros amigos
@@ -68,13 +68,13 @@ Se piden dos numeros y se revisa si son amigos sumando los divisores propios de 
 ## 22. Caminos en una cuadricula
 Dados n y m, calculamos cuantas formas hay de ir desde la esquina superior izquierda a la inferior derecha, moviendo solo derecha o abajo
 
-## 23. Sistema de colas
+## 23. Sistema de filas
 Simulamos una fila donde cada cliente tiene un tiempo de atencion, calculamos el tiempo total y el promedio. Se usan colas y ciclos
 
-## 24. Ahorcado basico
+## 24. Ahorcado
 El programa elige una palabra y el usuario intenta adivinar letra por letra, gana si completa la palabra antes de quedarse sin intentos
 
-## 25. Planificador de tareas
+## 25. Planificar de tareas
 Clase Tarea con nombre, prioridad y estado, el planificador guarda una lista de tareas en el que puede agregarlas, completarlas y mostrar las pendientes o terminadas
 
 # Fin
